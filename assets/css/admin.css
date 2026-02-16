@@ -1,0 +1,575 @@
+body {
+    background-color: #1b1f24;
+    color: #ffffffd2;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.homecontainer {
+    display: grid;
+    grid-template-columns: 300px auto;
+    grid-template-rows: auto 1fr;
+    min-height: 100vh;
+}
+
+.toppanel {
+    grid-column: 1/3;
+    grid-row: 1/2;
+    padding: 2rem;
+    text-transform: uppercase;
+    font-variant: small-caps;
+    font-weight: bolder;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1c1f24;
+    color: #fff;
+}
+
+.toppanel .container-fluid {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #23292e;
+    height: 2rem;
+    padding: 0 10px;
+}
+
+.toppanel .admin {
+    font-size: x-large;
+}
+
+.d-flex.align-items-center {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #fff;
+}
+
+.leftpanel {
+    grid-column: 1/2;
+    grid-row: 2/3;
+    background-color: #191010;
+    color: #fff;
+    padding-top: 20px;
+}
+
+.leftpanel .navbar-nav {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.leftpanel .navbar-nav .nav-item {
+    margin-bottom: 5px;
+    font-size: 20px;
+}
+
+.leftpanel .navbar-nav .nav-link {
+    display: flex;
+    align-items: center;
+    color: #beb5b5;
+    text-decoration: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.leftpanel .navbar-nav .nav-link i {
+    font-size: 20px;
+    margin-right: 10px;
+}
+
+.leftpanel .navbar-nav .nav-link:hover {
+    background-color: #3c526d;
+    color: #fff;
+    transform: scale(1.02);
+}
+
+#danger {
+    color: red;
+}
+
+.contentpanel {
+    grid-column: 2/3;
+    grid-row: 2/3;
+    padding: 20px;
+    background-color: #fff;
+    color: #000;
+}
+
+/***********************ADD CANDIDATE******************/
+
+.registrationform {
+    background: #7fd3ff; 
+    padding: 25px 50px 35px;
+    margin: 0 auto;           
+    max-width: 900px;        
+    border-radius: 2px;
+}
+
+.registrationform h2 {
+    margin: -20px 0 20px;
+    font-size: 28px;
+    font-weight: bolder;
+    color: #000;
+    text-align: center;
+}
+
+.registrationform .input-group {
+    margin-bottom: 10px;
+    display: flex;
+}
+
+.registrationform .input-group-text {
+    width: 100px;      
+    background: #eef1f4;
+    border: 1px solid #cfd8dc;
+    border-right: none;
+    color: #000;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.registrationform .form-control {
+    border: 1px solid #cfd8dc;
+    padding: 8px 12px;       
+    font-size: 14px;
+    border-radius: 0;
+    box-shadow: none;
+    width: 70%;
+}
+
+.registrationform textarea.form-control {
+    min-height: 100px; 
+    resize: none;
+}
+
+.registrationform input[type="file"] {
+    width: 40%;
+    padding: 8px;
+    background: #fff;
+    border: 2px solid #6aaeff;
+    border-radius: 6px;
+}
+
+.registrationform .btn-primary {
+    margin-top: 10px;
+    padding: 9px 16px;
+    font-size: 14px;
+    background: #1e73ff;
+    border: none;
+    border-radius: 4px;
+    font-weight: 500;
+    color: #fff;
+}
+
+.registrationform .btn-primary:hover {
+    background: linear-gradient(90deg, #0a8c1d, #f4d03f);
+    transform: scale(1.1);
+    color: #fff;
+}
+
+/****************MANAGE CANDIDATE**********************/
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 28px;
+    font-weight: bolder;
+    color: #000;
+    margin: -1.5rem 0 10px;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.table th, .table td {
+    padding: 12px 15px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+.table th {
+    background-color: #343a40;
+    color: #fff;
+    font-weight: 600;
+}
+
+.table tbody tr:nth-child(even) {
+    background-color: #f3f3f3;
+}
+
+.table tbody tr:hover {
+    background-color: #d1e7ff;
+}
+
+.table img {
+    border-radius: 4px;
+}
+
+.btn {
+    padding: 5px 10px;
+    font-size: 13px;
+    border-radius: 4px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-sm {
+    padding: 4px 8px;
+    font-size: 12px;
+}
+
+.btn-warning {
+    background-color: #07ff7f;
+    color: #000;
+    border: none;
+}
+
+.btn-warning:hover {
+    background: linear-gradient(90deg, #0a8c1d, #f4d03f);
+    transform: scale(1.1);
+    color: #fff;
+}
+
+.btn-danger {
+    background-color: red;
+    color: #020202;
+    border: none;
+}
+
+.btn-danger:hover {
+    background: linear-gradient(90deg, #0a8c1d, red);
+    transform: scale(1.1);
+    color: #fff;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/*************UPDATE CANDIDATE*************/
+
+.updateform {
+    background: #7fd3ff;
+    padding: 25px 50px 35px;
+    margin: 0 auto;
+    max-width: 700px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    font-family: Arial, sans-serif;
+}
+
+.updateform h2 {
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    margin: -8px 0 25px;
+    color: #000;
+}
+
+.updateform form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.updateform .update {
+    display: flex;
+    width: 100%;
+    margin-bottom: 10px;
+    align-items: center;
+}
+
+.updateform .input-group-text {
+    width: 130px;
+    background: #eef1f4;
+    border: 1px solid #cfd8dc;
+    border-right: none;
+    color: #000;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+    border-radius: 4px 0 0 4px;
+}
+
+.updateform #descr{
+    padding: 40px 8px;
+   
+}
+.updateform .form-control {
+    flex: 1;
+    border: 1px solid #cfd8dc;
+    padding: 9px 12px;
+    font-size: 14px;
+    border-radius: 0 4px 4px 0;
+    outline: none;
+}
+
+.updateform .form-control:focus {
+    border-color: #1e73ff;
+    box-shadow: 0 0 5px rgba(30, 115, 255, 0.3);
+}
+
+.updateform textarea.form-control {
+    resize: none;
+    min-height: 80px;
+}
+
+.updateform input[type="file"] {
+    width: 40%;
+    padding: 8px;
+    background: #fff;
+    border: 2px solid #6aaeff;
+    border-radius: 6px;
+}
+
+.updateform #description {
+    padding: 40px 8px;
+}
+
+.updateform .btn-primary {
+    padding: 10px 20px;
+    font-size: 14px;
+    background: #1e73ff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.updateform .btn-primary:hover {
+    background: linear-gradient(90deg, #0a8c1d, #f4d03f);
+    transform: scale(1.05);
+}
+
+/************SETTING***************/
+.settings-form {
+    background: #7fd3ff;
+    padding: 25px 50px 35px;
+    margin: 0 auto;
+    max-width: 70%;
+    border-radius: 5px;
+}
+
+.settings-form .update {
+    display: flex;
+    margin-bottom: 15px;
+    align-items: center;
+}
+
+.settings-form .input-group-text {
+    width: 150px;
+    background: #eef1f4;
+    border: 1px solid #cfd8dc;
+    border-right: none;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+}
+
+.settings-form .form-control {
+    flex: 1;
+    padding: 10px 12px;
+    border: 1px solid #cfd8dc;
+    border-radius: 0;
+    font-size: 14px;
+}
+
+.settings-form .btn-primary {
+    background: #1e73ff;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 4px;
+    font-weight: 500;
+    cursor: pointer;
+    color: #fff;
+}
+
+.settings-form .btn-primary:hover {
+    background: linear-gradient(90deg, #0a8c1d, #f4d03f);
+    color: #000000;
+    transform: scale(1.05);
+}
+.scrollable-table {
+    max-height: 500px;      
+    overflow-y: auto;      
+    border: 1px solid #ddd;  
+    padding: 5px;           
+    border-radius: 5px;      
+}
+.admin-pro {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #fff; 
+}
+
+/******************HOME PAGE*************************/
+
+.dashboard-home {
+    padding: 20px;
+    text-align: center;
+}
+
+.dashboard-home h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.dashboard-row {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.dashboard-card {
+    flex: 0 0 280px;
+    height: 130px;
+    border-radius: 12px;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #fff;
+    transition: transform 0.2s, box-shadow 0.2s;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.dashboard-card.candidates {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+}
+
+.dashboard-card.clubs {
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+}
+
+.dashboard-card.votes {
+    background: linear-gradient(135deg, #00b09b, #96c93d);
+}
+
+.dashboard-icon {
+    font-size: 40px;
+    flex-shrink: 0;
+}
+
+.dashboard-info h5 {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 0 5px 0;
+}
+
+.dashboard-info p {
+    font-size: 22px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+/* ================= RESPONSIVE FOR MOBILE / SMALL SCREENS ================= */
+@media screen and (max-width: 768px) {
+
+    .homecontainer {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto;
+    }
+
+    .toppanel {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1rem;
+    }
+
+    .toppanel .container-fluid {
+        flex-direction: column;
+        align-items: flex-start;
+        height: auto;
+        padding: 5px 0;
+    }
+
+    .d-flex.align-items-center {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .leftpanel {
+        grid-column: 1/2;
+        grid-row: 2/3;
+        width: 100%;
+        padding-top: 10px;
+    }
+
+    .leftpanel .navbar-nav .nav-link {
+        padding: 8px 15px;
+        font-size: 16px;
+    }
+
+    .contentpanel {
+        grid-column: 1/2;
+        grid-row: 3/4;
+        padding: 15px;
+    }
+
+    .registrationform,
+    .updateform,
+    .settings-form {
+        padding: 20px 15px;
+        width: 95%;
+        max-width: 100%;
+    }
+
+    .dashboard-row {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
+
+    .dashboard-card {
+        flex: 1 1 100%;
+        max-width: 100%;
+        height: auto;
+        flex-direction: row;
+        justify-content: flex-start;
+        padding: 10px;
+    }
+
+    .dashboard-icon {
+        font-size: 36px;
+    }
+
+    .dashboard-info h5 {
+        font-size: 14px;
+    }
+
+    .dashboard-info p {
+        font-size: 18px;
+    }
+}

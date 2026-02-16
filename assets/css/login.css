@@ -1,0 +1,235 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.menucont {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 60px;
+    background-color: #0b3c5d;
+    color: #fff;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-left: -3rem;
+}
+
+.admin-menu {
+    color: #fff;
+    font-size: 22px;
+    margin-left: 0;
+    margin-right: 10px;
+    text-decoration: none;
+}
+
+.admin-menu:hover {
+    color: #f4d03f;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+}
+
+.logo span {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.menubar ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.menubar ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 16px;
+    text-transform: capitalize;
+}
+
+.menubar ul li a:hover,
+.menubar ul li a.active {
+    color: #f4d03f;
+}
+
+#active{
+    color: #f4d03f ;
+}
+
+.imagecont {
+    height: 90vh;
+    background: url("../image/login.jpg") center/cover no-repeat;
+    position: relative;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 400px;
+    padding: 40px 30px;
+    border-radius: 12px;
+    background-color: rgba(255, 255, 255, 0.25);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    backdrop-filter: blur(8px);
+    text-align: center;
+}
+
+.login-container h2 {
+    margin-bottom: 30px;
+    color: #0b3c5d;
+    font-size: 28px;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 14px 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.4);
+    font-size: 16px;
+}
+
+.login-container input:focus {
+    border-color: #f4d03f;
+    outline: none;
+    box-shadow: 0 0 5px rgba(244,208,63,0.5);
+}
+
+.login-container input:hover {
+    border-color: #020202;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: #fff;
+}
+
+.login-container button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #f4d03f, #d4ac0d);
+    color: #000;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.login-container button:hover {
+    background: linear-gradient(90deg, #0a8c1d, #f4d03f);
+    transform: scale(1.1);
+    color: #fff;
+}
+
+.footer {
+    background-color: #0b3c5d;
+    color: #fff;
+    padding: 40px 20px 10px;
+    text-align: center;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+    margin-bottom: 20px;
+}
+
+.follow h3 {
+    margin-bottom: 15px;
+    color: #f4d03f;
+}
+
+.follow a,
+.follow p {
+    display: block;
+    color: #ddd;
+    font-size: 14px;
+    margin-bottom: 8px;
+    text-decoration: none;
+}
+
+.follow a:hover {
+    color: #fff;
+}
+
+.footer-bottom {
+    border-top: 1px solid #2c5d85;
+    text-align: center;
+    padding-top: 10px;
+    font-size: 13px;
+    color: #ccc;
+}
+
+/* ================= RESPONSIVE FOR MOBILE / SMALL SCREENS ================= */
+@media screen and (max-width: 768px) {
+    .menucont {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px 20px;
+    }
+
+    .logo-area {
+        margin-left: 0;
+        flex-wrap: wrap;
+    }
+
+    .menubar ul {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .menubar ul li a {
+        font-size: 14px;
+        padding: 5px 0;
+    }
+
+    .imagecont {
+        height: 70vh;
+    }
+
+    .login-container {
+        padding: 30px 20px;
+        max-width: 90%;
+    }
+
+    .login-container h2 {
+        font-size: 24px;
+    }
+
+    .login-container input,
+    .login-container button {
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .footer-bottom {
+        font-size: 12px;
+    }
+}
