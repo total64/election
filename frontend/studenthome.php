@@ -2,8 +2,8 @@
 session_start();
 $election_active = include('../backend/check_election.php');
 
-if (!isset($_SESSION['student_id'])) {
-    header("Location: ../frontend/studentlogin.php");
+if (!isset($_SESSION['role']) || $_SESSION['role'] !== 'student') {
+    header("Location: ../frontend/login.php");
     exit();
 }
 ?>

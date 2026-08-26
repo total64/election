@@ -1,8 +1,8 @@
 <?php
 session_start();
 
-if (!isset($_SESSION['admin_id'])) {
-    header("Location: ../frontend/adminlogin.php");
+if (!isset($_SESSION['role']) || $_SESSION['role'] !== 'admin') {
+    header("Location: ../frontend/login.php");
     exit();
 }
 ?>
