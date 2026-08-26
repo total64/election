@@ -11,7 +11,7 @@
 
 <header class="menucont">
     <div class="logo-area">
-        <a href="adminlogin.php" class="admin-menu" title="Admin Login">
+        <a href="home.php" class="admin-menu" title="home">
             <i class="fi fi-br-bars-sort"></i>
         </a>
 
@@ -27,7 +27,7 @@
             <li><a href="about.php">About</a></li>
             <li><a href="services.php">Services</a></li>
             <li><a href="contactus.php">Contact Us</a></li>
-            <li><a href="studentlogin.php">Login</a></li>
+            <li><a href="login.php">Login</a></li>
         </ul>
     </nav>
 </header>
@@ -40,7 +40,7 @@
             This platform enables students to vote for their president
             and select clubs securely, transparently and efficiently.
         </p>
-        <a href="studentlogin.php" class="btn">Get Started</a>
+        <a href="login.php" class="btn">Get Started</a>
     </div>
 </section>
 

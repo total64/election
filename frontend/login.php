@@ -7,41 +7,44 @@ session_start();
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Student Login | Jimma University</title>
+    <title>Login | Jimma University</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@flaticon/flaticon-uicons/css/all/all.min.css">
     <link rel="stylesheet" href="../assets/css/login.css">
 </head>
 <body>
     <header class="menucont">
         <div class="logo-area">
-            <a href="adminlogin.php" class="admin-menu" title="Admin Login">
+            <a href="home.php" class="admin-menu" title="home">
                 <i class="fi fi-br-bars-sort"></i>
             </a>
+
             <div class="logo">
                 <img src="../assets/image/logo.jpg" alt="Jimma University Logo">
                 <span>Jimma University</span>
             </div>
         </div>
+
         <nav class="menubar">
             <ul>
-                <li><a href="home.php">Home</a></li>
+                <li><a href="home.php" class="active">Home</a></li>
                 <li><a href="about.php">About</a></li>
                 <li><a href="services.php">Services</a></li>
                 <li><a href="contactus.php">Contact Us</a></li>
-                <li><a href="studentlogin.php" class="active">Login</a></li>
+                <li><a href="login.php">Login</a></li>
             </ul>
         </nav>
     </header>
-<section class="imagecont">
+
+    <section class="imagecont">
         <div class="login-container">
-            <h2>Student Login</h2>
-            <form action="../backend/processstudentlogin.php" method="POST">
+            <h2>Login</h2>
+            <form action="../backend/processlogin.php" method="POST">
                 <input type="text" name="username" placeholder="Username" required>
                 <input type="password" name="password" placeholder="Password" required>
                 <button type="submit">Login</button>
             </form>
         </div>
-</section>
+    </section>
 
     <footer class="footer">
         <div class="footer-container">
@@ -54,10 +57,10 @@ session_start();
             </div>
             <div class="follow">
                 <h3>Quick Links</h3>
-                <a href="front.php">Home</a>
-                <a href="election.php">Election</a>
-                <a href="clubs.php">Clubs</a>
-                <a href="contact.php">Contact</a>
+                <a href="home.php">Home</a>
+                <a href="about.php">About</a>
+                <a href="services.php">Services</a>
+                <a href="contactus.php">Contact</a>
             </div>
             <div class="follow">
                 <h3>External Links</h3>
